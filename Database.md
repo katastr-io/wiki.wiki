@@ -1,0 +1,1 @@
+PostgreSQL 9.6 + PostGIS 2.3 is used as a database. The underlying data are located at `/mnt`.
