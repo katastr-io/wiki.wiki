@@ -1,6 +1,6 @@
 [nginx](http://nginx.org) is used as a web server. The app resides in `/opt/katastr.io` with its web-related parts being symlinked to the `/usr/share/nginx/katastr.io` directory. All the traffic is automatically redirected to the HTTPS.
 
-Run `sudo systemctl enable nginx` to autostart nginx.
+Run `sudo systemctl enable nginx` to start nginx on boot.
 
 [Let's Encrypt](https://letsencrypt.org) is used for SSL. It was installed and configured as mentioned [here](https://www.nginx.com/blog/free-certificates-lets-encrypt-and-nginx/) and is being periodically updated with cronjob.
 
