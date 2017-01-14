@@ -2,6 +2,11 @@
 
 Run `sudo systemctl enable nginx` to start nginx on boot.
 
+To make server available on the net, the following command has to be run:
+```
+firewall-cmd --add-service https --permanent
+```
+
 [Let's Encrypt](https://letsencrypt.org) is used for SSL. It was installed and configured as mentioned [here](https://www.nginx.com/blog/free-certificates-lets-encrypt-and-nginx/) and is being periodically updated with cronjob.
 
 ## Sidenotes
