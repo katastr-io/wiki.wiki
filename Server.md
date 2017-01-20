@@ -9,3 +9,5 @@ lsblk # list drives
 mkfs.ext4 /dev/sdb 2>/dev/null
 mount -t ext4 /dev/sdb /mnt/
 ```
+
+Put `/dev/sdb                /mnt                    ext4    defaults        0 0` line inside `/etc/fstab` to persist the drive between server restarts.
